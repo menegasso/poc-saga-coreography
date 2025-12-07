@@ -1,0 +1,35 @@
+# Maven
+target/
+.m2/
+*.jar
+*.war
+*.ear
+*.zip
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+
+# Build
+*.class
+*.log
+*.ctxt
+.classpath
+.project
+.settings/
+
+# Spring Boot
+.springBeans
+*.jks
+
+# Node (if applicable)
+node_modules/
+npm-debug.log
+
+# Environment
+.env
+.env.local
